@@ -5,13 +5,13 @@
   "homepage": "https://sudhanshu-jha.github.io/Meme-Generator/",
   "dependencies": {
     "gh-pages": "^2.0.1",
-    "react": "^16.4.2",
-    "react-bootstrap": "^0.32.3",
-    "react-dom": "^16.4.2",
-    "react-redux": "^5.0.7",
-    "react-scripts": "1.1.4",
-    "redux": "^4.0.0",
-    "redux-thunk": "^2.3.0"
+    "react": "^19.0.0",
+    "react-bootstrap": "^2.10.0",
+    "react-dom": "^19.0.0",
+    "react-redux": "^9.0.0",
+    "react-scripts": "5.0.1",
+    "redux": "^5.0.0",
+    "redux-thunk": "^3.0.0"
   },
   "scripts": {
     "start": "react-scripts start",

@@ -3,7 +3,7 @@ import { connect } from 'react-redux';
 import '../styles/index.css';
 
 import MemeItem from './MemeItem';
-import { Form, FormGroup, FormControl, ControlLabel } from 'react-bootstrap';
+import { Form } from 'react-bootstrap';
 import MyMemes from '../components/MyMemes';
 
 class App extends Component {
@@ -24,22 +24,20 @@ class App extends Component {
                 <h2><u>Welcome to the Meme generator</u></h2>
                 <MyMemes/>
                 <h4><i>Write Some Text</i></h4>
-                <Form inline>
-                    <FormGroup>
-                        <ControlLabel>Top</ControlLabel>
-                        {' '}
-                        <FormControl 
-                        type="text" 
+                <Form>
+                    <Form.Group className="mb-3">
+                        <Form.Label>Top</Form.Label>
+                        <Form.Control
+                        type="text"
                         onChange={ event => this.setState({ text0: event.target.value })}
-                        ></FormControl>
-                        {' '}
-                        <FormGroup>
-                            <ControlLabel>Bottom</ControlLabel>
-                            <FormControl type="text" onChange={event => this.setState({
-                                text1: event.target.value
-                            })}></FormControl>
-                        </FormGroup>
-                    </FormGroup>
+                        />
+                    </Form.Group>
+                    <Form.Group className="mb-3">
+                        <Form.Label>Bottom</Form.Label>
+                        <Form.Control type="text" onChange={event => this.setState({
+                            text1: event.target.value
+                        })}/>
+                    </Form.Group>
                 </Form>
                 {
                     this.props.memes.slice(0,this.state.memeLimit).map((meme, index) => {

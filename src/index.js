@@ -1,5 +1,5 @@
 import React from 'react';
-import ReactDOM from 'react-dom';
+import { createRoot } from 'react-dom/client';
 import App from './components/App';
 
 import { createStore, applyMiddleware } from 'redux';
@@ -14,7 +14,8 @@ const store = createStore(rootReducer, applyMiddleware(thunk));
 store.subscribe(()=> console.log('store', store.getState()));
 store.dispatch(fetchMemes());
 
-ReactDOM.render(
+const root = createRoot(document.getElementById('root'));
+root.render(
 <Provider store={store}>
     <App/>
-</Provider>, document.getElementById('root'));
+</Provider>);
